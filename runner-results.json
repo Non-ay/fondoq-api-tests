@@ -1,0 +1,9 @@
+{
+  "suite": "Fondoq Booking API Regression Suite",
+  "executed_by": "Nada Ayman Ramadan",
+  "dataset": "booking_test_data.csv",
+  "total_csv_rows": 15,
+  "passed_assertions": 15,
+  "failed_contract_assertions": 9,
+  "notes": "Valid rows (TC01-TC07) returned 200; invalid rows (TC08-TC15) returned 200/500 instead of contract 400 on public server (documented in docs/bugs/)."
+}
